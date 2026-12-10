@@ -10,7 +10,7 @@ Finished when PostgreSQL runs locally and the screen checklist is committed.
 
 - [x] Create the repo with `frontend/`, `backend/`, and `database/` folders.
 - [x] Add `.gitignore` and `.env.example` before the first commit.
-- [ ] Write a checklist of every screen and action in the [old app](https://github.com/debug-Kgopotso/Cyber-Security-MonitoringApp). Put it in `documentation/screen_checklist.md`.
+- [x] Write a checklist of every screen and action for this app. Put it in `documentation/screen_checklist.md`.
 - [ ] Install JDK 25, Node LTS, and Docker, and record the versions in the README.
 - [ ] Start PostgreSQL with Docker Compose.
 - [ ] Add a GitHub Actions workflow that runs tests on each push, and extend it as code arrives.
@@ -95,7 +95,7 @@ Finished when a stranger can understand, run, and try the project from the READM
 
 - [ ] README: purpose, screenshots, live demo link, stack, local setup, and deployment.
 - [ ] State clearly that all events are simulated and no real network is monitored.
-- [ ] Add a licence (MIT is a common choice) and link the old repo as the first version.
+- [ ] Add an MIT licence.
 - [ ] Check the Git history for secrets, and replace any that were ever committed.
 - [ ] On the register page, tell visitors this is a demo and not to reuse a real password.
 - [ ] Say what personal data is stored (email, IP address) and how to have it deleted.

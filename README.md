@@ -1,10 +1,10 @@
 # Cyber Security Monitoring
 
-A personal portfolio rebuild of a security monitoring app. It is built in public and meant to be deployed later to Vercel.
+A personal portfolio security monitoring app. It is built in public and meant to be deployed later to Vercel.
 
 **Every security event in this app is simulated.** The app does not scan, contact, or monitor a real network. Nothing here blocks real traffic or ingests live threat feeds.
 
-The GitHub repository name is **SOC**. This is the second version. The first version stays at [Cyber-Security-MonitoringApp](https://github.com/debug-Kgopotso/Cyber-Security-MonitoringApp).
+The GitHub repository name is **SOC**.
 
 The full rebuild plan is in [`documentation/security_app_rebuild_plan.pdf`](documentation/security_app_rebuild_plan.pdf). Open tasks are in [`TASKS.md`](TASKS.md).
 
